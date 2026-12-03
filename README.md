@@ -187,6 +187,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Toxiccan/typeshi/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 ## Two Pointers
 |  |
 | ------- |
@@ -416,6 +417,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Toxiccan/typeshi/tree/master/0572-subtree-of-another-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -449,6 +451,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0226-invert-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
 |  |
@@ -562,4 +565,8 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Toxiccan/typeshi/tree/master/0005-longest-palindromic-substring) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
