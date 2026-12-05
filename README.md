@@ -61,6 +61,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0875-koko-eating-bananas](https://github.com/Toxiccan/typeshi/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Toxiccan/typeshi/tree/master/0918-maximum-sum-circular-subarray) |
 | [0978-longest-turbulent-subarray](https://github.com/Toxiccan/typeshi/tree/master/0978-longest-turbulent-subarray) |
+| [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/Toxiccan/typeshi/tree/master/1260-shift-2d-grid) |
 | [1357-apply-discount-every-n-orders](https://github.com/Toxiccan/typeshi/tree/master/1357-apply-discount-every-n-orders) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Toxiccan/typeshi/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -185,6 +186,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0200-number-of-islands](https://github.com/Toxiccan/typeshi/tree/master/0200-number-of-islands) |
 | [0427-construct-quad-tree](https://github.com/Toxiccan/typeshi/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
+| [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/Toxiccan/typeshi/tree/master/1260-shift-2d-grid) |
 ## Union-Find
 |  |
@@ -192,6 +194,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0128-longest-consecutive-sequence](https://github.com/Toxiccan/typeshi/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Toxiccan/typeshi/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 ## Two Pointers
 |  |
 | ------- |
@@ -425,6 +428,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0543-diameter-of-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Toxiccan/typeshi/tree/master/0572-subtree-of-another-tree) |
+| [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -459,6 +463,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
 |  |
