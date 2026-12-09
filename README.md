@@ -196,6 +196,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0128-longest-consecutive-sequence](https://github.com/Toxiccan/typeshi/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Toxiccan/typeshi/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 ## Two Pointers
 |  |
@@ -430,6 +431,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0543-diameter-of-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Toxiccan/typeshi/tree/master/0572-subtree-of-another-tree) |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -465,6 +467,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/Toxiccan/typeshi/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -584,4 +587,13 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
