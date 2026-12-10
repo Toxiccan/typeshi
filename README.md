@@ -53,6 +53,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0628-maximum-product-of-three-numbers](https://github.com/Toxiccan/typeshi/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Toxiccan/typeshi/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Toxiccan/typeshi/tree/master/0658-find-k-closest-elements) |
+| [0682-baseball-game](https://github.com/Toxiccan/typeshi/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Toxiccan/typeshi/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Toxiccan/typeshi/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Toxiccan/typeshi/tree/master/0746-min-cost-climbing-stairs) |
@@ -285,6 +286,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0150-evaluate-reverse-polish-notation](https://github.com/Toxiccan/typeshi/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Toxiccan/typeshi/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Toxiccan/typeshi/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/Toxiccan/typeshi/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Toxiccan/typeshi/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Toxiccan/typeshi/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/Toxiccan/typeshi/tree/master/0856-score-of-parentheses) |
@@ -359,6 +361,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Toxiccan/typeshi/tree/master/0682-baseball-game) |
 | [1260-shift-2d-grid](https://github.com/Toxiccan/typeshi/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Toxiccan/typeshi/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Toxiccan/typeshi/tree/master/3360-stone-removal-game) |
