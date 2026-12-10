@@ -27,17 +27,10 @@ class Solution {
                 stack.push(operations[i]);
             }
         }
-        if(stack.isEmpty())
+        for(int i = stack.size() - 1;i >= 0;i--)
         {
-            return 0;
-        }
-        else
-        {
-            for(int i = stack.size() - 1;i >= 0;i--)
-            {
-                res = res + Integer.parseInt(stack.peek());
-                stack.pop();
-            }
+            res = res + Integer.parseInt(stack.peek());
+            stack.pop();
         }
         return res;
     }
