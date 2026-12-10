@@ -65,6 +65,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/Toxiccan/typeshi/tree/master/1260-shift-2d-grid) |
 | [1357-apply-discount-every-n-orders](https://github.com/Toxiccan/typeshi/tree/master/1357-apply-discount-every-n-orders) |
+| [1598-crawler-log-folder](https://github.com/Toxiccan/typeshi/tree/master/1598-crawler-log-folder) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Toxiccan/typeshi/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Toxiccan/typeshi/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Toxiccan/typeshi/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -137,6 +138,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Toxiccan/typeshi/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0981-time-based-key-value-store](https://github.com/Toxiccan/typeshi/tree/master/0981-time-based-key-value-store) |
 | [1360-number-of-days-between-two-dates](https://github.com/Toxiccan/typeshi/tree/master/1360-number-of-days-between-two-dates) |
+| [1598-crawler-log-folder](https://github.com/Toxiccan/typeshi/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Toxiccan/typeshi/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Toxiccan/typeshi/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2409-count-days-spent-together](https://github.com/Toxiccan/typeshi/tree/master/2409-count-days-spent-together) |
@@ -287,6 +289,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0853-car-fleet](https://github.com/Toxiccan/typeshi/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/Toxiccan/typeshi/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Toxiccan/typeshi/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1598-crawler-log-folder](https://github.com/Toxiccan/typeshi/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Toxiccan/typeshi/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
 |  |
