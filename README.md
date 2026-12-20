@@ -329,6 +329,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0836-rectangle-overlap](https://github.com/Toxiccan/typeshi/tree/master/0836-rectangle-overlap) |
 | [1360-number-of-days-between-two-dates](https://github.com/Toxiccan/typeshi/tree/master/1360-number-of-days-between-two-dates) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Toxiccan/typeshi/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1922-count-good-numbers](https://github.com/Toxiccan/typeshi/tree/master/1922-count-good-numbers) |
 | [2409-count-days-spent-together](https://github.com/Toxiccan/typeshi/tree/master/2409-count-days-spent-together) |
 | [2864-maximum-odd-binary-number](https://github.com/Toxiccan/typeshi/tree/master/2864-maximum-odd-binary-number) |
 | [3360-stone-removal-game](https://github.com/Toxiccan/typeshi/tree/master/3360-stone-removal-game) |
@@ -360,6 +361,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0206-reverse-linked-list](https://github.com/Toxiccan/typeshi/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Toxiccan/typeshi/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Toxiccan/typeshi/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/Toxiccan/typeshi/tree/master/1922-count-good-numbers) |
 ## Simulation
 |  |
 | ------- |
