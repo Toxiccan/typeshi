@@ -285,6 +285,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0145-binary-tree-postorder-traversal](https://github.com/Toxiccan/typeshi/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Toxiccan/typeshi/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Toxiccan/typeshi/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Toxiccan/typeshi/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Toxiccan/typeshi/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Toxiccan/typeshi/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Toxiccan/typeshi/tree/master/0739-daily-temperatures) |
@@ -307,6 +308,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0155-min-stack](https://github.com/Toxiccan/typeshi/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/Toxiccan/typeshi/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Toxiccan/typeshi/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0232-implement-queue-using-stacks](https://github.com/Toxiccan/typeshi/tree/master/0232-implement-queue-using-stacks) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0981-time-based-key-value-store](https://github.com/Toxiccan/typeshi/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/Toxiccan/typeshi/tree/master/1357-apply-discount-every-n-orders) |
@@ -539,6 +541,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Toxiccan/typeshi/tree/master/0232-implement-queue-using-stacks) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Toxiccan/typeshi/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
