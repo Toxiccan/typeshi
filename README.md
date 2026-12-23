@@ -50,6 +50,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0403-frog-jump](https://github.com/Toxiccan/typeshi/tree/master/0403-frog-jump) |
 | [0427-construct-quad-tree](https://github.com/Toxiccan/typeshi/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Toxiccan/typeshi/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Toxiccan/typeshi/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Toxiccan/typeshi/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Toxiccan/typeshi/tree/master/0658-find-k-closest-elements) |
@@ -241,6 +242,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0162-find-peak-element](https://github.com/Toxiccan/typeshi/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Toxiccan/typeshi/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Toxiccan/typeshi/tree/master/0209-minimum-size-subarray-sum) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Toxiccan/typeshi/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/Toxiccan/typeshi/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Toxiccan/typeshi/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Toxiccan/typeshi/tree/master/0704-binary-search) |
