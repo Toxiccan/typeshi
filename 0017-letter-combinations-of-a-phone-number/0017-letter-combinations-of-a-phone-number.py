@@ -1,0 +1,27 @@
+class Solution(object):
+    def letterCombinations(self, digits):
+        l = {
+            2:["a","b","c"],
+            3:["d","e","f"],
+            4:["g","h","i"],
+            5:["j","k","l"],
+            6:["m","n","o"],
+            7:["p","q","r","s"],
+            8:["t","u","v"],
+            9:["w","x","y","z"]
+            }
+        arr = []
+        self.recursion(l,arr,digits,"",0)
+        return arr
+
+    def recursion(self,l,arr,digits,string,index):
+        if index == len(digits):
+            arr.append(string)
+            return
+        characters = l[int(digits[index])]
+        for ch in characters:
+            self.recursion(l,arr,digits,string + ch,index + 1)
+        
+
+            
+
