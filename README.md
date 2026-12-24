@@ -66,6 +66,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0994-rotting-oranges](https://github.com/Toxiccan/typeshi/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/Toxiccan/typeshi/tree/master/1260-shift-2d-grid) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Toxiccan/typeshi/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/Toxiccan/typeshi/tree/master/1357-apply-discount-every-n-orders) |
 | [1598-crawler-log-folder](https://github.com/Toxiccan/typeshi/tree/master/1598-crawler-log-folder) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Toxiccan/typeshi/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -248,6 +249,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0704-binary-search](https://github.com/Toxiccan/typeshi/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Toxiccan/typeshi/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/Toxiccan/typeshi/tree/master/0981-time-based-key-value-store) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Toxiccan/typeshi/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Toxiccan/typeshi/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Greedy
 |  |
