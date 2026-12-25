@@ -384,6 +384,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Toxiccan/typeshi/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/Toxiccan/typeshi/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/Toxiccan/typeshi/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/Toxiccan/typeshi/tree/master/0584-find-customer-referee) |
