@@ -100,6 +100,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0567-permutation-in-string](https://github.com/Toxiccan/typeshi/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/Toxiccan/typeshi/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/Toxiccan/typeshi/tree/master/1357-apply-discount-every-n-orders) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Toxiccan/typeshi/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Toxiccan/typeshi/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Sorting
 |  |
@@ -148,6 +149,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [1360-number-of-days-between-two-dates](https://github.com/Toxiccan/typeshi/tree/master/1360-number-of-days-between-two-dates) |
 | [1598-crawler-log-folder](https://github.com/Toxiccan/typeshi/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Toxiccan/typeshi/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Toxiccan/typeshi/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Toxiccan/typeshi/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2409-count-days-spent-together](https://github.com/Toxiccan/typeshi/tree/master/2409-count-days-spent-together) |
 | [2864-maximum-odd-binary-number](https://github.com/Toxiccan/typeshi/tree/master/2864-maximum-odd-binary-number) |
@@ -178,6 +180,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0347-top-k-frequent-elements](https://github.com/Toxiccan/typeshi/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Toxiccan/typeshi/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Toxiccan/typeshi/tree/master/0451-sort-characters-by-frequency) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Toxiccan/typeshi/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Toxiccan/typeshi/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Quickselect
 |  |
