@@ -462,6 +462,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Toxiccan/typeshi/tree/master/0572-subtree-of-another-tree) |
 | [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -499,6 +500,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0463-island-perimeter](https://github.com/Toxiccan/typeshi/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Toxiccan/typeshi/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Toxiccan/typeshi/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Toxiccan/typeshi/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -623,6 +625,7 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 | [0207-course-schedule](https://github.com/Toxiccan/typeshi/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Toxiccan/typeshi/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Toxiccan/typeshi/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -635,8 +638,17 @@ be my dsa practice questions,jupyter notebooks containing programs on various ty
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Toxiccan/typeshi/tree/master/0207-course-schedule) |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Toxiccan/typeshi/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Toxiccan/typeshi/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
